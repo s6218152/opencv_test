@@ -1,0 +1,15 @@
+# Ignore virtual environments
+.venv/
+venv/
+
+# Ignore temporary files
+.DS_Store
+temp_in/
+temp_out/
+
+# Ignore IDE settings
+.vscode/
+
+# Ignore lama outputs and models
+lama/outputs/
+lama/models/
